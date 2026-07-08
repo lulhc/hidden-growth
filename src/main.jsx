@@ -46,6 +46,8 @@ function SoftParticles() {
   );
 }
 
+const MODEL_FRONT_ROTATION_Y = -Math.PI / 2;
+
 function FashionModel() {
   const group = useRef();
   const { scene } = useGLTF(modelUrl);
@@ -85,8 +87,8 @@ function FashionModel() {
 
   useFrame((_, delta) => {
     if (!group.current) return;
-    group.current.rotation.y = THREE.MathUtils.damp(group.current.rotation.y, pointer.x * 0.24, 4.2, delta);
-    group.current.rotation.x = THREE.MathUtils.damp(group.current.rotation.x, -pointer.y * 0.12, 4.2, delta);
+    group.current.rotation.y = THREE.MathUtils.damp(group.current.rotation.y, MODEL_FRONT_ROTATION_Y + pointer.x * 0.28, 4.2, delta);
+    group.current.rotation.x = THREE.MathUtils.damp(group.current.rotation.x, -pointer.y * 0.14, 4.2, delta);
   });
 
   return (
