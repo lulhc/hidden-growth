@@ -1,4 +1,5 @@
-﻿const revealTargets = document.querySelectorAll(".reveal, .concept-section");
+﻿const THREE = window.THREE;
+const revealTargets = document.querySelectorAll(".reveal, .concept-section");
 const crossfadeGroups = document.querySelectorAll("[data-crossfade]");
 const hero = document.querySelector(".hero");
 const webScene = document.querySelector(".web-scene");
@@ -468,6 +469,7 @@ window.addEventListener(
   },
   { passive: true },
 );
+
 
 
 

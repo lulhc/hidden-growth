@@ -1,3 +1,8 @@
 *.docx
 .netlify/
 
+hero/*.glb
+!hero/hidden-growth-model.glb
+node_modules/
+_tmp_*
+docs/
